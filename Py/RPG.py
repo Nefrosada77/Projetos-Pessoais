@@ -2,8 +2,9 @@ import random
 import math
 import cutie
 import os
-import csv
-
+import json
+import tkinter as Tk
+from tkinter import filedialog
 #--------------------------------------------------------------------------------------------------------------------------------------
 #SKILL CLASS
 class Skill():
@@ -527,19 +528,20 @@ os.system('cls' if os.name == 'nt' else 'clear')
 def createSkill(name : str, pow : int, cost : int, type : int, desc : str, target : int, level: int):
     skCompedium.add(Skill(name, pow, cost, type, desc, target, level))
 
-compediumFile = "skCompedium.csv"
+root = Tk.Tk()
+root.withdraw()
+link_skills = filedialog.askopenfilename()
 fields = []
 rows = []
 
-with open(compediumFile, 'r') as csvfile:
-    csvreader = csv.reader(csvfile)
+with open(link_skills, 'r') as file:
+    data = json.load(file)
 
-    fields = next(csvreader)
-    for row in csvreader:
-        rows.append(row)
+print(data)
     
-for row in rows:
-    createSkill(row[0], int(row[1]), int(row[2]), int(row[3]), row[4], int(row[5]), int(row[6]))
+for item in data:
+    pass
+    #createSkill(row[0], int(row[1]), int(row[2]), int(row[3]), row[4], int(row[5]), int(row[6]))
 
 for skill in skCompedium.CompleteList:
     #print(skill.skName)

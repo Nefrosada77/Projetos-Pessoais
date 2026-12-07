@@ -1,0 +1,99 @@
+{
+    "_comment" : "name,power,cost,type,desc,target,level",
+    "Basic Attack": {
+        "Power": 10,
+        "Cost": 0,
+        "Type": 0,
+        "Desc": "Deals low physical damage to one enemy",
+        "Target": 0,
+        "Level" : 1
+    },
+    "Agi": {
+        "Power": 20,
+        "Cost": 10,
+        "Type": 1,
+        "Desc": "Deals low fire damage to one enemy",
+        "Target": 0,
+        "Level" : 1   
+    },
+    "Bufu": {
+        "Power": 20,
+        "Cost": 10,
+        "Type": 2,
+        "Desc": "Deals low ice damage to one enemy",
+        "Target": 0,
+        "Level" : 1  
+    },
+    "Zio": {
+        "Power": 20,
+        "Cost": 10,
+        "Type": 3,
+        "Desc": "Deals low electric damage to one enemy",
+        "Target": 0,
+        "Level" : 1  
+    },
+    "Zan": {
+        "Power": 20,
+        "Cost": 10,
+        "Type": 4,
+        "Desc": "Deals low force damage to one enemy",
+        "Target": 0,
+        "Level" : 1  
+    },
+    "Hama": {
+        "Power": 10,
+        "Cost": 5,
+        "Type": 5,
+        "Desc": "Deals low light damage to one enemy",
+        "Target": 0,
+        "Level" : 1  
+    },    
+    "Mudo": {
+        "Power": 10,
+        "Cost": 5,
+        "Type": 6,
+        "Desc": "Deals low dark damage to one enemy",
+        "Target": 0,
+        "Level" : 1  
+    },
+    "Dia": {
+        "Power": 10,
+        "Cost": 15,
+        "Type": 7,
+        "Desc": "Heals a low amount of healt for one ally",
+        "Target": 2,
+        "Level" : 1  
+    },      
+    "Maragi": {
+        "Power": 20,
+        "Cost": 2,
+        "Type": 1,
+        "Desc": "Deals low fire damage to all enemies",
+        "Target": 1,
+        "Level" : 10  
+    },       
+    "Mabufu": {
+        "Power": 20,
+        "Cost": 2,
+        "Type": 2,
+        "Desc": "Deals low ice damage to all enemies",
+        "Target": 1,
+        "Level" : 10  
+    },       
+    "Mazio": {
+        "Power": 20,
+        "Cost": 2,
+        "Type": 3,
+        "Desc": "Deals low electric damage to all enemies",
+        "Target": 1,
+        "Level" : 10  
+    },    
+    "Mazan": {
+        "Power": 20,
+        "Cost": 2,
+        "Type": 4,
+        "Desc": "Deals low force damage to all enemies",
+        "Target": 1,
+        "Level" : 10  
+    }
+}
